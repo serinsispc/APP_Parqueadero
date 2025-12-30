@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:zxing="clr-namespace:ZXing.Net.Maui.Controls;assembly=ZXing.Net.MAUI.Controls"
+             x:Class="AppParqueadero.ScanDatabasePage"
+             Title="Escanear QR"
+             BackgroundColor="#0B1A30">
+
+    <Grid Padding="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <!-- Título -->
+            <RowDefinition Height="*" />
+            <!-- Cámara -->
+            <RowDefinition Height="Auto" />
+            <!-- Resultado -->
+            <RowDefinition Height="Auto" />
+            <!-- Entrada manual -->
+        </Grid.RowDefinitions>
+
+        <!-- Título -->
+        <Label Grid.Row="0"
+               Text="Escanea el código QR del parqueadero"
+               TextColor="White"
+               FontSize="20"
+               HorizontalTextAlignment="Center"
+               Margin="0,10" />
+
+        <!-- Cámara -->
+        <Frame Grid.Row="1"
+               Padding="0"
+               CornerRadius="20"
+               BackgroundColor="Black">
+            <zxing:CameraBarcodeReaderView x:Name="cameraView"
+                                           IsDetecting="True"
+                                           BarcodesDetected="CameraView_BarcodesDetected" />
+        </Frame>
+
+        <!-- Resultado del escaneo -->
+        <Label Grid.Row="2"
+               x:Name="ResultLabel"
+               Text="Esperando lectura..."
+               TextColor="#B0C4DE"
+               HorizontalTextAlignment="Center"
+               Margin="0,10" />
+
+        <!-- OPCIÓN MANUAL -->
+        <VerticalStackLayout Grid.Row="3"
+                             Spacing="6"
+                             Margin="0,10,0,0">
+
+            <Label Text="¿No puedes escanear el código?"
+                   TextColor="White"
+                   FontSize="14"
+                   HorizontalTextAlignment="Center" />
+
+            <Entry x:Name="ManualDbEntry"
+                   Placeholder="Escribe el nombre de la base de datos..."
+                   PlaceholderColor="#7F8FA6"
+                   TextColor="White"
+                   BackgroundColor="#15233D"
+                   Keyboard="Text"
+                   Margin="0,5,0,0" />
+
+            <Button x:Name="BtnConfirmarManual"
+                    Text="Usar este nombre"
+                    CornerRadius="20"
+                    Margin="0,5,0,0"
+                    Clicked="BtnConfirmarManual_Clicked" />
+        </VerticalStackLayout>
+
+    </Grid>
+</ContentPage>

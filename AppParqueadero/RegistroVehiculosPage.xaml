@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AppParqueadero.RegistroVehiculosPage"
+             Title="Registro de Vehículos"
+             BackgroundColor="#1E1E1E">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="16" Spacing="14">
+
+            <!-- ================= ENCABEZADO ================= -->
+            <Frame BackgroundColor="#2B2B2B" CornerRadius="12" Padding="16">
+                <VerticalStackLayout Spacing="10">
+
+                    <Label Text="Registrar Vehículo"
+                           FontAttributes="Bold"
+                           FontSize="20"
+                           TextColor="White"/>
+
+                    <Grid ColumnDefinitions="Auto,*" ColumnSpacing="10">
+
+
+                    </Grid>
+
+                    <!-- PLACA GRANDE -->
+                    <Frame BackgroundColor="#333"
+       Padding="20"
+       CornerRadius="14"
+       Margin="0,10,0,0">
+
+                        <Entry x:Name="PlacaGrandeEntry"
+           Text=""
+           FontSize="46"
+           FontAttributes="Bold"
+           TextColor="White"
+           HorizontalTextAlignment="Center"
+           BackgroundColor="Transparent"
+           TextChanged="PlacaGrandeEntry_TextChanged"/>
+                    </Frame>
+
+
+                    <!-- ================= BOTÓN BUSCAR ================= -->
+                    <Button Text="BUSCAR"
+                            x:Name="btnBuscar"
+                    HeightRequest="55"
+                    CornerRadius="28"
+                    BackgroundColor="#0078FF"
+                    TextColor="White"
+                    FontAttributes="Bold"
+                    Clicked="btnBuscar_Clicked"/>
+
+                </VerticalStackLayout>
+            </Frame>
+
+
+            <!-- ================= TIPO DE VEHÍCULO ================= -->
+            <Frame BackgroundColor="#2B2B2B" CornerRadius="12" Padding="16">
+                <VerticalStackLayout Spacing="12">
+
+                    <Label Text="Tipo de vehículo"
+               FontAttributes="Bold"
+               FontSize="18"
+               TextColor="White" />
+
+                    <Grid ColumnDefinitions="*,*,*,*"
+              ColumnSpacing="10">
+
+                        <!-- MOTO -->
+                        <Button Grid.Column="0"
+                    CornerRadius="12"
+                    BackgroundColor="#6A5ACD"
+                    Padding="6"
+                    CommandParameter="MOTO"
+                    Text="MOTO"
+                    TextColor="White"
+                    FontSize="12"
+                    ImageSource="motorcycle.png"
+                    ContentLayout="Top,4" />
+
+                        <!-- AUTO -->
+                        <Button Grid.Column="1"
+                    CornerRadius="12"
+                    BackgroundColor="#6A5ACD"
+                    Padding="6"
+                    CommandParameter="AUTO"
+                    Text="AUTO"
+                    TextColor="White"
+                    FontSize="12"
+                    ImageSource="car.png"
+                    ContentLayout="Top,4" />
+
+                        <!-- CAMIONETA -->
+                        <Button Grid.Column="2"
+                    CornerRadius="12"
+                    BackgroundColor="#6A5ACD"
+                    Padding="6"
+                    CommandParameter="CAMIONETA"
+                    Text="CAMIONETA"
+                    TextColor="White"
+                    FontSize="11"
+                    ImageSource="pickup.png"
+                    ContentLayout="Top,4" />
+
+                        <!-- CAMIÓN -->
+                        <Button Grid.Column="3"
+                    CornerRadius="12"
+                    BackgroundColor="#6A5ACD"
+                    Padding="6"
+                    CommandParameter="CAMION"
+                    Text="CAMIÓN"
+                    TextColor="White"
+                    FontSize="12"
+                    ImageSource="truck.png"
+                    ContentLayout="Top,4" />
+
+                    </Grid>
+
+                </VerticalStackLayout>
+            </Frame>
+
+
+
+
+            <!-- ================= TIEMPO ================= -->
+            <Frame BackgroundColor="#2B2B2B" CornerRadius="12" Padding="16">
+
+                <Grid ColumnDefinitions="*,*" ColumnSpacing="12">
+                    <Label Text="Días 0"
+                           x:Name="DiasLabel"
+                           TextColor="White" FontSize="18" />
+                    <Label Text="Horas 0:00"
+                           x:Name="HorasLabel"
+                           TextColor="White" FontSize="18"
+                           HorizontalTextAlignment="End"/>
+                </Grid>
+
+            </Frame>
+
+
+
+            <!-- ================= TOTAL ================= -->
+            <Frame BackgroundColor="#2B2B2B" CornerRadius="12" Padding="16">
+                <VerticalStackLayout HorizontalOptions="Center">
+                    <Label Text="TOTAL"
+                           FontAttributes="Bold"
+                           FontSize="18"
+                           TextColor="White"
+                           HorizontalTextAlignment="Center"/>
+                    <Label Text="$0"
+                           x:Name="CambioLabel"
+                           FontSize="28"
+                           TextColor="White"
+                           HorizontalTextAlignment="Center"/>
+                </VerticalStackLayout>
+            </Frame>
+
+
+            <!-- ================= BOTÓN COBRAR ================= -->
+            <Button Text="COBRAR"
+                    HeightRequest="55"
+                    CornerRadius="28"
+                    BackgroundColor="#0078FF"
+                    TextColor="White"
+                    FontAttributes="Bold"
+                    Clicked="OnRegistrarClicked"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

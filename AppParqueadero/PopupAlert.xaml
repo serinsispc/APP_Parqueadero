@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<toolkit:Popup
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:toolkit="http://schemas.microsoft.com/dotnet/2022/maui/toolkit"
+    x:Class="AppParqueadero.PopupAlert"
+    Color="#80000000"
+    CanBeDismissedByTappingOutsideOfPopup="True">
+
+    <Frame
+        Padding="0"
+        BackgroundColor="Transparent"
+        HasShadow="False"
+        HorizontalOptions="Center"
+        VerticalOptions="Center"
+        CornerRadius="20">
+        <!-- 👈 AQUÍ va el CornerRadius -->
+
+        <!-- Contenedor principal con animación -->
+        <VerticalStackLayout
+            x:Name="RootLayout"
+            Padding="25"
+            Spacing="15"
+            WidthRequest="280"
+            BackgroundColor="#202020"
+            HorizontalOptions="Center"
+            VerticalOptions="Center"
+            Scale="0.8"
+            Opacity="0"
+            TranslationY="20"
+            Loaded="RootLayout_Loaded">
+
+            <!-- Ícono dinámico -->
+            <Label 
+                x:Name="Icono"
+                Text="⚠️"
+                FontSize="55"
+                HorizontalOptions="Center" />
+
+            <!-- Título -->
+            <Label
+                x:Name="LblTitulo"
+                FontSize="22"
+                FontAttributes="Bold"
+                TextColor="#FFFFFF"
+                HorizontalOptions="Center" />
+
+            <!-- Mensaje -->
+            <Label
+                x:Name="LblMensaje"
+                FontSize="15"
+                TextColor="#DDDDDD"
+                HorizontalTextAlignment="Center" />
+
+            <!-- Botón -->
+            <Button
+                Text="Aceptar"
+                BackgroundColor="#007AFF"
+                TextColor="White"
+                CornerRadius="12"
+                Clicked="CerrarPopup" />
+
+        </VerticalStackLayout>
+    </Frame>
+</toolkit:Popup>

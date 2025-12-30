@@ -1,0 +1,27 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36705.20
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AppParqueadero", "AppParqueadero\AppParqueadero.csproj", "{563A554F-A7C1-4104-A305-8275DE4B2432}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{563A554F-A7C1-4104-A305-8275DE4B2432}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{563A554F-A7C1-4104-A305-8275DE4B2432}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{563A554F-A7C1-4104-A305-8275DE4B2432}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{563A554F-A7C1-4104-A305-8275DE4B2432}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{563A554F-A7C1-4104-A305-8275DE4B2432}.Release|Any CPU.Build.0 = Release|Any CPU
+		{563A554F-A7C1-4104-A305-8275DE4B2432}.Release|Any CPU.Deploy.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C7017BFC-241D-4241-A158-D3E94D75FA42}
+	EndGlobalSection
+EndGlobal

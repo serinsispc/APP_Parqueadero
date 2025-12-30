@@ -1,0 +1,109 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AppParqueadero.MainPage"
+             BackgroundColor="#0B1A30"
+             Title="Iniciar sesión">
+
+    <ScrollView>
+        <Grid Padding="24">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="*" />
+                <RowDefinition Height="Auto" />
+            </Grid.RowDefinitions>
+
+            <!-- ENCABEZADO / LOGO -->
+            <VerticalStackLayout Grid.Row="0"
+                                 Spacing="8"
+                                 Margin="0,20,0,20"
+                                 HorizontalOptions="Center">
+                <Image Source="dotnet_bot.png"
+                       HeightRequest="120"
+                       Aspect="AspectFit" />
+
+                <Label Text="Parqueadero Serinsis PC"
+                       TextColor="White"
+                       FontAttributes="Bold"
+                       FontSize="22"
+                       HorizontalTextAlignment="Center" />
+
+                <Label Text="Inicia sesión para continuar"
+                       TextColor="#B0C4DE"
+                       FontSize="14"
+                       HorizontalTextAlignment="Center" />
+            </VerticalStackLayout>
+
+            <!-- TARJETA DE LOGIN -->
+            <Frame Grid.Row="1"
+                   Padding="20"
+                   CornerRadius="18"
+                   HasShadow="True"
+                   BackgroundColor="White">
+                <VerticalStackLayout Spacing="16">
+                    <Label Text="Credenciales"
+                           FontAttributes="Bold"
+                           FontSize="18"
+                           TextColor="#0B1A30" />
+
+                    <VerticalStackLayout Spacing="6">
+                        <Label Text="Usuario"
+                               FontSize="13"
+                               TextColor="#555" />
+                        <Entry x:Name="UsuarioEntry"
+                               Placeholder="Escribe tu usuario"
+                               Keyboard="Email"
+                               ClearButtonVisibility="WhileEditing" />
+                    </VerticalStackLayout>
+
+                    <VerticalStackLayout Spacing="6">
+                        <Label Text="Contraseña"
+                               FontSize="13"
+                               TextColor="#555" />
+                        <Entry x:Name="PasswordEntry"
+                               Placeholder="Escribe tu contraseña"
+                               IsPassword="True"
+                               ClearButtonVisibility="Never" />
+                    </VerticalStackLayout>
+
+                    <HorizontalStackLayout Spacing="6"
+                                           VerticalOptions="Center">
+                        <CheckBox x:Name="RecordarCheck" />
+                        <Label Text="Recordar en este dispositivo"
+                               VerticalTextAlignment="Center"
+                               FontSize="12"
+                               TextColor="#555" />
+                    </HorizontalStackLayout>
+
+                    <Button x:Name="BtnLogin"
+                            Text="Ingresar"
+                            Margin="0,10,0,0"
+                            HeightRequest="45"
+                            CornerRadius="22"
+                            BackgroundColor="#1E90FF"
+                            TextColor="White"
+                            FontAttributes="Bold"
+                            Clicked="OnLoginClicked" />
+
+                    <!-- Opcional: botón de configuración de servidor -->
+                    <Button Text="Configurar servidor"
+                            HeightRequest="40"
+                            CornerRadius="20"
+                            BackgroundColor="#EEF3FF"
+                            TextColor="#1E90FF"
+                            FontSize="12"
+                            Clicked="OnConfigClicked" />
+                </VerticalStackLayout>
+            </Frame>
+
+            <!-- PIE DE PÁGINA -->
+            <Label Grid.Row="2"
+                   Text="© 2025 Serinsis PC · Módulo Parqueadero"
+                   FontSize="10"
+                   TextColor="#8FA0C0"
+                   Margin="0,16,0,0"
+                   HorizontalTextAlignment="Center" />
+        </Grid>
+    </ScrollView>
+
+</ContentPage>

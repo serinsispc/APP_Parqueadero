@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AppParqueadero.ScannerPage"
+             Title="Escanear código">
+
+    <Grid x:Name="RootGrid">
+
+        <!-- Aquí inyectamos la cámara por C# -->
+
+        <!-- Texto guía -->
+        <Label Text="Apunte la cámara al código"
+               HorizontalOptions="Center"
+               VerticalOptions="End"
+               Margin="0,0,0,40"
+               TextColor="White"
+               FontAttributes="Bold"/>
+
+    </Grid>
+</ContentPage>
